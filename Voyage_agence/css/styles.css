@@ -1,0 +1,176 @@
+.nav-link:hover {
+    color: #ffc107;
+    border-bottom: #ffc107 solid 2px;
+}
+
+.nav-item.dropdown:hover .dropdown-menu {
+  display: block;
+  margin-top: 0; 
+}
+
+
+.dropdown-menu {
+  transition: all 0.5s ease;
+  border-bottom: #ffc107 solid 5px;
+}
+
+
+
+.hero {
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+              url(../image/hero.jpg); 
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  background-attachment: fixed;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero h1 span {
+  color: #ffc107; 
+}
+
+.hero .btn-warning {
+  border-radius: 30px;
+  transition: 0.3s;
+}
+
+.hero .btn-warning:hover {
+  background-color: #ff8c00; 
+}
+
+
+
+
+.destinations {
+  background: #f9f9f9;
+}
+
+.destination-card {
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.destination-card img {
+  height: 250px;
+  object-fit: cover;
+}
+
+.destination-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+
+
+
+.services {
+  background: #ffffff;
+}
+
+.service-card {
+  background: #f9f9f9;
+  border-radius: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.service-card .icon {
+  font-size: 3rem;
+  color: #ffc107; /* Jaune/orangé pour rappeler le voyage */
+}
+
+
+
+
+.circuits {
+  background: #f9f9f9;
+}
+
+.circuits .accordion-button {
+  font-weight: 600;
+  color: #333;
+}
+
+.circuits .accordion-button:not(.collapsed) {
+  background-color: #ffc107;
+  color: white;
+}
+
+.circuits .accordion-item {
+  border-radius: 8px;
+  overflow: hidden;
+  margin-bottom: 10px;
+  border: 1px solid #e0e0e0;
+}
+
+
+
+
+
+.contact {
+  background: #f9f9f9;
+}
+
+.contact form {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact form:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+
+.contact button {
+  border-radius: 30px;
+  transition: background 0.3s;
+}
+
+.contact button:hover {
+  background-color: #ff8c00;
+}
+
+
+
+
+.footer {
+  background: #1a1a1a;
+}
+
+.footer h5, .footer h4 {
+  color: #fff;
+}
+
+.footer p, .footer li {
+  color: #d3d3d3;
+}
+
+.footer .footer-link {
+  color: #d3d3d3;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer .footer-link:hover {
+  color: #ffc107;
+}
+
+/* Icônes sociales */
+.social-icon {
+  color: #fff;
+  font-size: 1.5rem;
+  transition: transform 0.3s, color 0.3s;
+}
+
+.social-icon:hover {
+  color: #ffc107;
+  transform: translateY(-5px);
+}

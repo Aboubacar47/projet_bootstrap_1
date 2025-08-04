@@ -1,0 +1,86 @@
+.nav-link:hover {
+    color: #e9792ed5;
+    border-bottom: #e9792ed5 solid 2px;
+}
+
+.nav-item.dropdown:hover .dropdown-menu {
+  display: block;
+  margin-top: 0; 
+}
+
+
+.dropdown-menu {
+  transition: all 0.5s ease;
+  border-bottom: #e9792ed5 solid 5px;
+}
+.hero{
+    background :linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)), url(../image/assortiment-d-aliments-surgeles-sur-la-table.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 90vh;
+    background-attachment: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+.navbar{
+    position: sticky;
+    backdrop-filter: blur(1px);
+    background: rgba(255, 255, 255, 0.8);
+}
+
+.O{
+    color: #de0808e0;
+}
+
+.card-img-top {
+  height: 300px;      
+  object-fit: cover;  
+}
+
+.card-over{
+    transition: all 0.5s ease  ;
+
+}
+
+.card-hover img{
+  transition: all 0.5s ease  ;  
+}
+
+.card-hover:hover img{
+  transform: scale(1.1);
+}
+
+
+.video video {
+  width: 100%;        
+  max-width: 1000px;   
+  height: 70vh;       
+  object-fit: cover;
+  border-radius: 10px; 
+}
+
+
+.bordure_bas{
+  text-decoration: underline;
+  
+}
+
+.formulaire{
+  background-color:#e9792ed5;
+}
+
+.btn-outline-orange {
+  color: orange;
+  border: 2px solid #e9792ed5;
+  background-color: transparent;
+  transition: 0.3s;
+}
+
+.btn-outline-orange:hover {
+  background-color: #e9792ed5;
+  color: white;
+}
+
+

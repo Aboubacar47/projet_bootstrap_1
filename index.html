@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant O'café</title>
+    <link rel="shortcut icon" href="image/fav icon.png" type="image/x-icon">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="bootstrap-5.3.7-dist/css/bootstrap.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg fixed-top ">
+    <div class="container">
+        <img src="image/fav icon.png" alt="Logo" width="30" height="24">
+        <a class="navbar-brand fw-bold" href="#">'Café</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+            aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto ">
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Acceuil</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link" href="#" id="assuranceDropdown" role="button">
+                        Menu
+                        <i class="bi bi-chevron-down"></i>
+                    </a>
+                    <ul class="dropdown-menu" aria-labelledby="assuranceDropdown">
+                        <li><a class="dropdown-item" href="#">Cuisine Africaine</a></li>
+                        <li><a class="dropdown-item" href="#">Cuisine Europenne</a></li>
+                        <li><a class="dropdown-item" href="#">Nos Café</a></li>
+                        <li><a class="dropdown-item" href="#">Boissons</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Contact</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">A propos</a>
+                </li>
+            </ul>
+            <a href="/Voyage_agence/index_voyage.html" class="btn btn-outline-orange">Voir notre agence de voyage</a>
+
+        </div>
+    </div>
+</nav>
+
+<section class="hero ">
+    <div class="container position-absolute mb-4">
+        <div class="row d-flex justify-content-center align-items-center">
+             <div class="text-center text-white">
+                    <h1 class="display-4 fw-bold">Bienvenue au <span class="O">O</span>'café</h1>
+                    <p class="lead">Découvrez nos plats et boissons exquis, préparés avec passion.</p>
+                    <a href="#" class="btn btn-outline-orange">Reserver une Table</a>
+                </div>
+        </div>   
+    </div>
+</section>
+
+<h1 class="my-4 text-center bordure_bas">Decouvrez Nos Spécialité</h1>
+
+<section class="cart my-4">
+    <div class="container">
+        <h2 class="text-center mb-4">Nos Spécialités</h2>
+        <p class="text-center mb-5">
+            Découvrez les délices de notre restaurant : des plats savoureux préparés avec des ingrédients frais, 
+            alliant cuisine africaine et européenne pour satisfaire toutes vos envies.
+        </p>
+        <div class="row">
+            <!-- Plat 1 -->
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="card h-100 position-relative overflow-hidden card-over shadow-sm">
+                    <img src="image/A1.jpg" class="card-img-top img-fluid" alt="Poulet rôti">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Poulet Rôti</h5>
+                        <p class="card-text">Un poulet doré à la perfection, accompagné de légumes frais et d'une sauce maison irrésistible.</p>
+                        <p class="fw-bold text-success fs-5">7 500 F CFA</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Plat 2 -->
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="card h-100 position-relative overflow-hidden card-over shadow-sm">
+                    <img src="image/A2.jpg" class="card-img-top img-fluid" alt="Poisson grillé">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Poisson Grillé</h5>
+                        <p class="card-text">Poisson frais grillé au feu de bois, servi avec du riz parfumé et une sauce épicée.</p>
+                        <p class="fw-bold text-success fs-5">8 000 F CFA</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Plat 3 -->
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="card h-100 position-relative overflow-hidden card-over shadow-sm">
+                    <img src="image/A3.jpg" class="card-img-top img-fluid" alt="Pizza spéciale">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Pizza Spéciale</h5>
+                        <p class="card-text">Pizza garnie de fromage fondant, de légumes frais et de viande savoureuse, cuite au four traditionnel.</p>
+                        <p class="fw-bold text-success fs-5">6 500 F CFA</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section class="deo my-4 mb-4">
+    <div class="container">
+        <div class="row align-items-center justify-content-between gx-5">
+            <div class="col-lg-6">
+                <div class="video h-75">
+                    <video controls autoplay muted loop>
+                        <source src="image/deo.mp4" type="video/mp4">
+                    </video>
+                </div>
+            </div>
+            <div class="col-lg-6 ">
+                <h2 class="text-center">Bienvenue à <span class="O">O</span>’Café !</h2>
+                <p class="text-center">
+                    Situé au cœur d’Abidjan, O’Café est l’endroit idéal pour les amoureux de la bonne cuisine. Notre
+                    restaurant vous propose un voyage culinaire unique entre saveurs africaines authentiques et délices
+                    européens raffinés. <br>
+
+                    Chez O’Café, vous pourrez déguster : <br>
+                    • Des plats africains traditionnels comme l’attiéké poisson braisé, le poulet DG, le riz sauce
+                    graine ou encore le foutou sauce arachide. <br>
+                    • Des spécialités européennes telles que des pâtes fraîches, des steaks tendres, des salades
+                    gourmandes et des desserts faits maison.
+
+                    Nous mettons un point d’honneur à utiliser des ingrédients frais et de qualité, soigneusement
+                    sélectionnés pour offrir à chaque client une expérience gustative inoubliable. <br> Que vous soyez à la
+                    recherche d’un déjeuner rapide, d’un dîner romantique ou d’un repas convivial entre amis, O’Café
+                    saura satisfaire toutes vos envies. <br>
+
+                    Venez découvrir l’alliance parfaite entre tradition africaine et modernité européenne, dans une
+                    ambiance chaleureuse et conviviale.</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<h1 class="my-4 text-center bordure_bas">Contactez Nous</h1>
+
+<section class="contact">
+    <div class="container my-5">
+        <div class="row">
+            <form class=" formulaire text-white p-4 rounded-4 mt-n5 mx-auto w-75">
+                <h3 class="mb-4 text-center">Restaurant O'Café</h3>
+                <div class="row mb-3">
+                    <div class="col-6">
+                        <label for="firstName" class="form-label">Nom</label>
+                        <input type="text" class="form-control" id="firstName">
+                    </div>
+                    <div class="col-6">
+                        <label for="lastName" class="form-label">Prénoms</label>
+                        <input type="text" class="form-control" id="lastName">
+                    </div>
+                </div>
+                <div class="row mb-3">
+                    <div class="col-6">
+                        <label for="fEmailaddress" class="form-label">Addresse Email</label>
+                        <input type="text" class="form-control" id="firstName">
+                    </div>
+                    <div class="col-6">
+                        <label for="lMobilenumber" class="form-label">Numbero Téléphone</label>
+                        <input type="text" class="form-control" id="lastName">
+                    </div>
+                </div>
+                <div class="mb-3">
+                    <label for="subject" class="form-label">Menu</label>
+                    <input type="text" class="form-control" id="subject">
+                </div>
+                <div class="mb-3">
+                    <label for="message" class="form-label">Dscription du menu</label>
+                    <textarea class="form-control" id="message" rows="3"></textarea>
+                </div>
+    
+                <button type="submit" class="btn btn-light">Envoyer</button>
+            </form>
+    
+        </div>
+    
+    
+    </div>
+    
+    </div>
+</section>
+
+
+<section class="pied_page">
+  <footer class="bg-light text-dark text-center py-4">
+    <div class="container">
+      
+      <!-- Nom du restaurant -->
+      <h4 class="mb-3"> <span class="O">O</span>'Café</h4>
+
+      <!-- Informations de contact -->
+      <p>
+        📍 Yopougon, Abidjan, Côte d'Ivoire<br>
+        📞 +225 07 00 00 00<br>
+        ⏰ Ouvert tous les jours de 8h à 22h
+      </p>
+
+      <!-- Liens réseaux sociaux -->
+      <p class="mb-3">
+        Suivez-nous sur :
+        <a href="#" class="text-dark ms-2"><i class="bi bi-facebook"></i></a>
+        <a href="#" class="text-dark ms-2"><i class="bi bi-instagram"></i></a>
+        <a href="#" class="text-dark ms-2"><i class="bi bi-twitter"></i></a>
+        <a href="#" class="text-dark ms-2"><i class="bi bi-whatsapp"></i></a>
+      </p>
+
+      <!-- Copyright -->
+      <p class="small text-secondary mb-0">
+        &copy; 2025 <strong>O'Café</strong>. Tous droits réservés.
+      </p>
+
+    </div>
+  </footer>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script  src="bootstrap-5.3.7-dist/js/bootstrap.bundle.js"></script>
+</body>
+</html>
